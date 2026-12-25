@@ -1,0 +1,21 @@
+# Do NOT commit biometric datasets or cached ROI arrays
+*.npz
+*.npy
+*.bmp
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.zip
+*.tar.gz
+data/
+dataset/
+Tongji*/
+tongji*/
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
